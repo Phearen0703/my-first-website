@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Library - Ministry of Economy and Finance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span><i class="fa-solid fa-phone"></i> +208-6666-0112</span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-envelope"></i> info@example.com</span>
+                <span class="divider">|</span>
+                <span><i class="fa-regular fa-clock"></i> Sunday - Fri: 9 AM - 6 PM</span>
+            </div>
+            <div class="top-bar-right">
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+                <div class="language-selector">
+                    <img src="https://flagcdn.com/w20/kh.png" alt="Khmer"> ភាសាខ្មែរ
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="header-logo-bg"></div>
+        <div class="container">
+            <div class="logo-area">
+                <div class="logo-circle">
+                    <img src="https://via.placeholder.com/50x50/009A44/ffffff?text=Logo" alt="Ministry Logo" class="logo">
+                </div>
+                <div class="logo-text">
+                    <h1>ក្រសួងសេដ្ឋកិច្ចនិងហិរញ្ញវត្ថុ</h1>
+                    <h2>អគ្គលេខាធិការដ្ឋាន</h2>
+                    <h3>នាយកដ្ឋានបុគ្គលិក</h3>
+                </div>
+            </div>
+            
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#" class="active">ទំព័រដើម</a></li>
+                    <li><a href="#">អំពីបណ្ណាល័យ <i class="fa-solid fa-caret-down"></i></a></li>
+                    <li><a href="#">បណ្ណាល័យខ្មែរ <i class="fa-solid fa-caret-down"></i></a></li>
+                    <li><a href="#">ឯកសារបោះពុម្ពផ្សាយ <i class="fa-solid fa-caret-down"></i></a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn-login"><i class="fa-regular fa-user"></i> Login / Signup</button>
+                <div class="action-icons">
+                    <div class="icon-wrapper badge" data-count="3"><i class="fa-regular fa-bookmark"></i></div>
+                    <div class="icon-wrapper badge" data-count="4"><i class="fa-solid fa-cart-shopping"></i></div>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="carousel">
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active" style="background: linear-gradient(135deg, #0f5869, #009A44);">
+                    <div class="banner-content">
+                        <!-- Placeholder for the actual banner image contents -->
+                        <div class="banner-devices">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Laptop" class="laptop-img" style="opacity: 0.5;">
+                        </div>
+                        <div class="banner-text">
+                            <h2>ការដាក់ឱ្យដំណើរការមុខងារ<br>ស្នើសុំខ្ចីសៀវភៅតាមរយៈអនឡាញ</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-control next"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="carousel-indicators">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-bar">
+                <div class="search-category">
+                    <i class="fa-solid fa-list"></i> ប្រភេទសៀវភៅ <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="search-input-group">
+                    <input type="text" placeholder="ស្វែងរក...">
+                    <button class="btn-search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <div class="search-filters">
+                    <button class="btn-filter active">សៀវភៅទាំងអស់</button>
+                    <button class="btn-filter">E-Book</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content container">
+        <div class="content-header">
+            <h2><span class="icon-book-blue"><i class="fa-solid fa-book"></i></span> សៀវភៅថ្មីៗ</h2>
+        </div>
+        
+        <div class="book-grid">
+            <!-- Book Card 1 -->
+            <div class="book-card">
+                <div class="book-cover-container">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Book Cover" class="book-cover">
+                    <div class="floating-actions">
+                        <button class="action-btn"><i class="fa-solid fa-bookmark"></i></button>
+                        <button class="action-btn"><i class="fa-solid fa-share"></i></button>
+                    </div>
+                </div>
+                <div class="book-info">
+                    <div class="book-meta">
+                        <span class="views"><i class="fa-regular fa-eye"></i> ចំនួនអ្នកអាន: ៤,៣៨០</span>
+                        <span class="tag e-book">E-Book</span>
+                    </div>
+                    <h3 class="book-title">20 years of BioTrade: Connecting people, the planet and markets</h3>
+                    <button class="btn-view"><i class="fa-solid fa-cart-shopping"></i> ស្នើសុំ</button>
+                </div>
+            </div>
+
+            <!-- Book Card 2 -->
+            <div class="book-card">
+                <div class="book-cover-container">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Book Cover" class="book-cover">
+                    <div class="floating-actions">
+                        <button class="action-btn"><i class="fa-solid fa-bookmark"></i></button>
+                        <button class="action-btn"><i class="fa-solid fa-share"></i></button>
+                    </div>
+                </div>
+                <div class="book-info">
+                    <div class="book-meta">
+                        <span class="views"><i class="fa-regular fa-eye"></i> ចំនួនអ្នកអាន: ១,០២០</span>
+                        <span class="tag e-book">E-Book</span>
+                    </div>
+                    <h3 class="book-title">A European Union carbon border adjustment mechanism</h3>
+                    <button class="btn-view"><i class="fa-solid fa-cart-shopping"></i> ស្នើសុំ</button>
+                </div>
+            </div>
+
+            <!-- Book Card 3 -->
+            <div class="book-card">
+                <div class="book-cover-container">
+                    <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Book Cover" class="book-cover">
+                    <div class="floating-actions">
+                        <button class="action-btn"><i class="fa-solid fa-bookmark"></i></button>
+                        <button class="action-btn"><i class="fa-solid fa-share"></i></button>
+                    </div>
+                </div>
+                <div class="book-info">
+                    <div class="book-meta">
+                        <span class="views"><i class="fa-regular fa-eye"></i> ចំនួនអ្នកអាន: ៥៤០</span>
+                        <span class="tag e-book">E-Book</span>
+                    </div>
+                    <h3 class="book-title">A head in Cambodia: A Janne Murchy mystery</h3>
+                    <button class="btn-view"><i class="fa-solid fa-cart-shopping"></i> ស្នើសុំ</button>
+                </div>
+            </div>
+
+            <!-- Promotional Banner -->
+            <div class="promo-banner">
+                <div class="promo-content">
+                    <h3>ស្វែងរកឯកសារ<br>សាធារណៈនៅលើ</h3>
+                    <p>គេហទំព័រនាយកដ្ឋានបុគ្គលិក</p>
+                    <a href="#" class="btn-promo">ad.mef.gov.kh <i class="fa-solid fa-arrow-right"></i></a>
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Laptop Promo">
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <button class="btn-see-more">មើលបន្ថែម <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </main>
+
+    <!-- Footer Stats -->
+    <section class="footer-stats">
+        <div class="container stats-grid">
+            <div class="stat-title">
+                <h4>ចំនួនអ្នកទស្សនាគេហទំព័រ</h4>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">ចំនួនអ្នកទស្សនាថ្ងៃនេះ</span>
+                <span class="stat-value">២៥ នាក់</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">ចំនួនអ្នកទស្សនាខែនេះ</span>
+                <span class="stat-value">៨៩ នាក់</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">ចំនួនអ្នកទស្សនាឆ្នាំនេះ</span>
+                <span class="stat-value">២៣៧ នាក់</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">ចំនួនអ្នកទស្សនាសរុប</span>
+                <span class="stat-value">៣ ១៤៣ នាក់</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3 class="footer-heading">អាសយដ្ឋានទំនាក់ទំនង ៖</h3>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> ផ្លូវលេខ ៩២ សង្កាត់វត្តភ្នំ ខណ្ឌដូនពេញ រាជធានីភ្នំពេញ កម្ពុជា</li>
+                    <li><i class="fa-solid fa-envelope"></i> អ៊ីម៉ែល: info_ad@mef.gov.kh</li>
+                    <li><i class="fa-solid fa-globe"></i> គេហទំព័រ: ad.mef.gov.kh</li>
+                    <li><i class="fa-solid fa-phone"></i> លេខទូរស័ព្ទ: ០១២ ៣៤៥ ៦៧៨</li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3 class="footer-heading">គេហទំព័រហ្វេសប៊ុកផេក<br>នាយកដ្ឋានបុគ្គលិក</h3>
+                <div class="fb-page-placeholder">
+                    <div class="fb-header">
+                        <img src="https://via.placeholder.com/40x40/009A44/fff" alt="Logo">
+                        <div>
+                            <strong>នាយកដ្ឋានបុគ្គលិក</strong>
+                            <p>7K followers</p>
+                        </div>
+                    </div>
+                    <button class="btn-fb-follow"><i class="fa-brands fa-facebook"></i> Follow Page</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>រក្សាសិទ្ធិដោយ © ២០២០ នាយកដ្ឋានបុគ្គលិក នៃក្រសួងសេដ្ឋកិច្ច និងហិរញ្ញវត្ថុ</p>
+                <button class="btn-scroll-top"><i class="fa-solid fa-chevron-up"></i></button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
